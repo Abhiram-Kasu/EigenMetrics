@@ -1,0 +1,11 @@
+case,rows,cols,method,average_ms,relative_residual,estimated_rank,solution_norm
+tall,300,30,FullPivLU,1.902400e-01,9.177733e-16,30,3.167350e+00
+tall,300,30,CompleteOrthogonalDecomposition,1.495000e-01,3.243583e-16,30,3.167350e+00
+wide,30,300,FullPivLU,2.611600e-01,7.008524e-16,30,1.721746e+01
+wide,30,300,CompleteOrthogonalDecomposition,5.024200e-01,3.856240e-16,30,3.473966e+00
+very_tall,1500,30,FullPivLU,1.359320e+00,5.361500e-16,30,3.382003e+00
+very_tall,1500,30,CompleteOrthogonalDecomposition,7.783000e-01,3.400200e-16,30,3.382003e+00
+very_wide,30,1500,FullPivLU,1.193460e+00,7.935962e-16,30,5.256305e+01
+very_wide,30,1500,CompleteOrthogonalDecomposition,2.912400e+00,4.318454e-16,30,3.449820e+00
+nearly_dependent_columns,300,30,FullPivLU,1.321000e-01,7.614473e-16,30,3.171898e+00
+nearly_dependent_columns,300,30,CompleteOrthogonalDecomposition,1.046800e-01,3.306010e-16,30,3.171898e+00
