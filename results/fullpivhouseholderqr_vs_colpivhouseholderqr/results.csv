@@ -1,0 +1,11 @@
+case,rows,cols,method,average_ms,relative_residual,estimated_rank
+tall,300,30,ColPivHouseholderQR,1.455500e-01,3.735332e-16,30
+tall,300,30,FullPivHouseholderQR,2.546332e-01,3.056503e-16,30
+wide,30,300,ColPivHouseholderQR,2.331250e-01,4.309486e-16,30
+wide,30,300,FullPivHouseholderQR,2.750000e-01,7.053116e-16,30
+very_tall,1500,30,ColPivHouseholderQR,7.941834e-01,3.859259e-16,30
+very_tall,1500,30,FullPivHouseholderQR,9.581250e-01,3.484574e-16,30
+very_wide,30,1500,ColPivHouseholderQR,9.920250e-01,5.067491e-16,30
+very_wide,30,1500,FullPivHouseholderQR,1.071117e+00,8.655370e-16,30
+nearly_dependent_columns,300,30,ColPivHouseholderQR,7.917500e-02,3.432526e-16,30
+nearly_dependent_columns,300,30,FullPivHouseholderQR,1.268668e-01,3.957315e-16,30
