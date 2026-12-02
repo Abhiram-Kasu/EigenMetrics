@@ -1,0 +1,11 @@
+Eigen 5.0.1-dev+master; compiler Apple LLVM 21.0.0 (clang-2100.4.1.1); repetitions 9; warmups 2; seed 20261202; Eigen threads 1
+Validated 80 x 8
+Validated 800 x 8
+Validated 8000 x 8
+Validated 320 x 32
+Validated 3200 x 32
+Validated 32000 x 32
+Validated 1280 x 128
+Validated 12800 x 128
+Validated 2560 x 256
+Validated 25600 x 256
