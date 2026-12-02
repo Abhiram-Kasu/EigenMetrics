@@ -7,4 +7,4 @@ Each analysis is listed here:
 - [FullPivHouseholderQR vs. ColPivHouseholderQR](docs/fullpivhouseholderar_vs_colpivhouseholderqr.md)
 - [FullPivLU vs. CompleteOrthogonalDecomposition](docs/fullpivlu_vs_completeorthogonaldecomposition.md)
 - [HouseholderQR vs. RandColPivHouseholderQR](docs/householderqr_vs_randcolpivhouseholderqr.md)
-- [JacobiSVD vs. BDCSVD](docs/jacboisvd_vs_bdcsvd.md)
+- [JacobiSVD vs. BDCSVD](docs/jacobisvd_vs_bdcsvd.md)
