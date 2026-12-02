@@ -13,7 +13,9 @@ Each project requires a compatible C++23 compiler as well.
 To build and run a comparison from the repository root, for example:
 
 ```sh
-cmake -S implementations/jacobisvd_vs_bdcsvd -B build/jacobisvd_vs_bdcsvd -DCMAKE_BUILD_TYPE=Release
-cmake --build build/jacobisvd_vs_bdcsvd
-./build/jacobisvd_vs_bdcsvd/jacobisvd_vs_bdcsvd
+git submodule update --init --recursive
+cmake -S implementations/jacobisvd_vs_bdcsvd \
+  -B implementations/jacobisvd_vs_bdcsvd/build -DCMAKE_BUILD_TYPE=Release
+cmake --build implementations/jacobisvd_vs_bdcsvd/build
+./implementations/jacobisvd_vs_bdcsvd/build/jacobisvd_vs_bdcsvd
 ```
