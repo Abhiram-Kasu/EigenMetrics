@@ -8,7 +8,11 @@ Each comparison has its own CMake project and `src/main.cpp`:
 - `jacobisvd_vs_bdcsvd`
 - `colpivhouseholderqr_vs_llt`
 
-Each project requires a compatible C++23 compiler as well.
+The FullPivLU/CompleteOrthogonalDecomposition project uses C++17. The other
+projects use C++23. The JacobiSVD/BDCSVD project also requires standard library
+support for `<print>`.
+
+Recorded CSVs are stored in each project's `results/` directory.
 
 To build and run a comparison from the repository root, for example:
 

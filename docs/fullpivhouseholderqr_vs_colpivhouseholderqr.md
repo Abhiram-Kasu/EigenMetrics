@@ -14,7 +14,7 @@ I measured relative residual as norm(Ax - b) / norm(b). This checks whether the 
 
 ## Results
 
-Times below are in milliseconds. The raw output is in [results.csv](../results/fullpivhouseholderqr_vs_colpivhouseholderqr/results.csv).
+Times below are in milliseconds. The raw output is in [results.csv](../implementations/fullpivhouseholderqr_vs_colpivhouseholderqr/results/results.csv).
 
 | Test | Shape | Column time | Full time | Column residual | Full residual |
 | --- | --- | ---: | ---: | ---: | ---: |

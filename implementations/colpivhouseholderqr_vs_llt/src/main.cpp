@@ -1,6 +1,3 @@
-#ifndef NDEBUG
-#define NDEBUG
-#endif
 #include <Eigen/Cholesky>
 #include <Eigen/QR>
 
@@ -56,7 +53,7 @@ Measurement measure(Solver solve, const MatrixXd& a,
     const double missing = numeric_limits<double>::quiet_NaN();
 
     // Warm up before timing
-    (void)solve(a, b);
+    solve(a, b);
 
     array<double, trials> times{};
     Measurement measurement{0.0, missing, missing, 0};

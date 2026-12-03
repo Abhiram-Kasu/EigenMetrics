@@ -260,6 +260,8 @@ solution errors, or residuals.
 
 ## 5. Results and Discussion
 
+The recorded results are available in [results.csv](../implementations/colpivhouseholderqr_vs_llt/results/results.csv).
+
 ### 5.1 Median Execution Time
 
 ![Median Execution Time](Figures/1_time_vs_condition.png)
