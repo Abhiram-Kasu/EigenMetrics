@@ -8,3 +8,5 @@ Each analysis is listed here:
 - [FullPivLU vs. CompleteOrthogonalDecomposition](docs/fullpivlu_vs_completeorthogonaldecomposition.md)
 - [HouseholderQR vs. RandColPivHouseholderQR](docs/householderqr_vs_randcolpivhouseholderqr.md)
 - [JacobiSVD vs. BDCSVD](docs/jacobisvd_vs_bdcsvd.md)
+- [ColPivHouseholderQR vs. Normal Equations LLT](docs/colpivhouseholderqr_vs_llt.md)
+  

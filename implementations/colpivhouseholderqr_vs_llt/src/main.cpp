@@ -1,3 +1,6 @@
+#ifndef NDEBUG
+#define NDEBUG
+#endif
 #include <Eigen/Cholesky>
 #include <Eigen/QR>
 
@@ -78,8 +81,11 @@ Measurement measure(Solver solve, const MatrixXd& a,
     }
 
     sort(times.begin(), times.end());
-
-    measurement.median_us = times[trials / 2];
+    // If every trial failed, the time only measures how long it took to fail,
+    // so report NaN instead of a misleading number.
+    measurement.median_us = (measurement.failures == trials)
+                                ? missing
+                                : times[trials / 2];
 
     return measurement;
 }
