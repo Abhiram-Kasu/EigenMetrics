@@ -188,6 +188,43 @@ For each matrix dimension and target condition number:
 The experiment consisted of 744 timed solves, excluding
 the initial warm-up solves.
 
+### 3.5 Benchmark Environment
+
+| Parameter | Specification |
+|---|---|
+| CPU | Intel Xeon Gold 6226R @ 2.90 GHz |
+| Available logical CPUs | 32 |
+| Architecture | x86_64 |
+| Operating system | Ubuntu 22.04 |
+| Compiler | GCC (g++ 11.4.0) |
+| Build system | CMake |
+| Build configuration | Release |
+| Compiler flags | `-O3 -DNDEBUG` |
+| Execution environment | Course JupyterHub server |
+| Eigen version | Development snapshot (`nightly-1476-ge4c4f9d91`) |
+| C++ standard | C++23 |
+| CMake requirement | 3.20 or later |
+
+### 3.6 Reproducing the Experiment
+
+To reproduce the benchmark, navigate to the comparison
+directory and compile the program using CMake in Release mode:
+
+```bash
+cd EigenMetrics/implementations/colpivhouseholderqr_vs_llt
+
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build
+./build/colpivhouseholderqr_vs_llt > results.csv
+```
+
+The implementation uses C++23 and the repository-provided
+Eigen library located in `third_party/eigen`.
+
+The generated `results.csv` contains median execution times,
+relative solution errors, relative residuals, and solver
+failures for each experimental configuration.
+
 ---
 
 ## 4. Performance Metrics
@@ -491,6 +528,8 @@ and are not intended as universal performance guarantees.
   solution meets a particular accuracy requirement.
 - Execution times depend on hardware, compiler optimization,
   Eigen configuration, and the computational environment.
+- Benchmarks were conducted on a shared JupyterHub server.
+  Concurrent workloads may introduce variability in execution times.
 
 Future investigations could include varying the number of
 columns, testing additional random seeds, evaluating noisy
