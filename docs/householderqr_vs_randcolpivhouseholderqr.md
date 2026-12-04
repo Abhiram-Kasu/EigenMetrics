@@ -24,6 +24,14 @@ For each matrix A I generated a random vector x and calculated b = Ax. Both meth
 
 I used double precision a random seed of 42 and one Eigen thread. Each method was run once before timing and the runtime was averaged over five runs. Runtime includes both factorization and solving the system.
 
+One important thing to note is that RandColPivHouseholderQR does not always use randomized column pivoting. Eigen uses classical column pivoting for smaller matrices as an optimization because the additional work of creating randomized sketches may not be worth it.
+
+With the default block size settings, Eigen requires the smaller dimension of the matrix to be at least 192 to enter the randomized blocked algorithm.
+
+Based on Eigen's implementation, 7 of my 12 test cases use classical column pivoting while the remaining 5 enter the randomized blocked algorithm. The matrices with a smaller dimension of 30 use classical column pivoting while those with a smaller dimension of 300 or 500 enter the randomized algorithm.
+
+This is important when interpreting the results because not every test case directly compares HouseholderQR to actual randomized column pivoting. However the results still show how both Eigen solvers perform when using their default settings.
+
 ## Results
 
 I compared both methods using average runtime relative residual and relative solution error.
